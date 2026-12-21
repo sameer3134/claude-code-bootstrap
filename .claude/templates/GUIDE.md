@@ -1,7 +1,7 @@
 # Claude Templates — Developer Guide
 
 > Stack: **FastAPI · React · Next.js · PostgreSQL**
-> Run `/init` to hydrate these templates into active commands for your project.
+> Run `/bootstrap` to hydrate these templates into active commands for your project.
 
 ---
 
@@ -11,7 +11,7 @@
 templates/        ← Universal templates (placeholders like {{BE_FRAMEWORK}})
 commands/
   init.md         ← Entry point — always present, run this first
-  backend/        ← Populated by /init
+  backend/        ← Populated by /bootstrap
   frontend/
   cloud/
   general/
@@ -23,12 +23,12 @@ commands/
 
 ```
 1. /graphify    → builds graphify-out/GRAPH_REPORT.md + graph.json (importance scores, communities)
-2. /init        → reads Graphify output, hydrates all templates with real importance scores + project values
+2. /bootstrap        → reads Graphify output, hydrates all templates with real importance scores + project values
 ```
 
-`/init` requires Graphify output to inject node importance into every template's `{{GRAPH_IMPORTANCE_LOGIC}}` slot. Running `/init` first leaves those as placeholders.
+`/bootstrap` requires Graphify output to inject node importance into every template's `{{GRAPH_IMPORTANCE_LOGIC}}` slot. Running `/bootstrap` first leaves those as placeholders.
 
-**`/init` generates these files:**
+**`/bootstrap` generates these files:**
 
 | File | Purpose |
 |---|---|
@@ -42,15 +42,15 @@ commands/
 | `graphify-out/GRAPH_REPORT.md` | Plain-language knowledge graph — node importance, communities, cross-file relationships |
 | `graphify-out/graph.json` | Persistent graph for precise node/edge lookups |
 
-`/general/onboard` and `/general/research_codebase` read `GRAPH_REPORT.md` automatically — no re-crawling needed.
+`/general-onboard` and `/general-research-codebase` read `GRAPH_REPORT.md` automatically — no re-crawling needed.
 
-**Invocation syntax after `/init`:**
+**Invocation syntax after `/bootstrap`:**
 ```
-/init                        → always works (flat, pre-exists)
-/backend/api-scaffold        → after /init
-/chains/bugfix-workflow      → after /init
-/general/create_plan         → after /init
-/review/pr-enhance           → after /init
+/bootstrap                        → always works (flat, pre-exists)
+/backend-api-scaffold        → after /bootstrap
+/chains-bugfix-workflow      → after /bootstrap
+/general-create-plan         → after /bootstrap
+/review-pr-enhance           → after /bootstrap
 ```
 
 ---
@@ -167,7 +167,7 @@ commands/
 
 ## Chains/ — Full Workflow Playbooks
 
-Chains wire multiple templates into an ordered workflow. Run `/init chain=<id>` to generate a `WORKFLOW.md` playbook.
+Chains wire multiple templates into an ordered workflow. Run `/bootstrap chain=<id>` to generate a `WORKFLOW.md` playbook.
 
 | Chain | Steps | Use when |
 |---|---|---|
@@ -194,7 +194,7 @@ When Graphify analyses your project graph, it injects importance scores here. Co
 
 ## Placeholder Reference
 
-All `{{TOKENS}}` are filled by `/init`. Key ones for this stack:
+All template placeholders are filled by `/bootstrap`. Key ones for this stack:
 
 | Token | Value after hydration |
 |---|---|
