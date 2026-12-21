@@ -1,0 +1,36 @@
+{
+  "name": "claude-bootstrap",
+  "displayName": "Claude Bootstrap",
+  "version": "2.0.0",
+  "description": "Detects your repo's stack and generates project-specific Claude Code skills (backend, frontend, cloud, review, workflow chains) with a deterministic, tested hydrator.",
+  "author": {
+    "name": "Mohd Sameer"
+  },
+  "homepage": "https://github.com/sameer3134/claude-testing",
+  "repository": "https://github.com/sameer3134/claude-testing",
+  "license": "MIT",
+  "keywords": [
+    "bootstrap",
+    "skills",
+    "scaffold",
+    "claude-code"
+  ],
+  "skills": [
+    "./.claude/skills"
+  ],
+  "agents": [
+    "./.claude/agents/architect-reviewer.md",
+    "./.claude/agents/code-reviewer.md",
+    "./.claude/agents/codebase-analyzer.md",
+    "./.claude/agents/codebase-locator.md",
+    "./.claude/agents/codebase-pattern-finder.md",
+    "./.claude/agents/debugger.md",
+    "./.claude/agents/linear-searcher.md",
+    "./.claude/agents/linear-ticket-reader.md",
+    "./.claude/agents/performance-engineer.md",
+    "./.claude/agents/security-auditor.md",
+    "./.claude/agents/thoughts-analyzer.md",
+    "./.claude/agents/thoughts-locator.md",
+    "./.claude/agents/web-search-researcher.md"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "claude-bootstrap",
+  "description": "Claude Bootstrap: generate project-specific Claude Code skills from your repo's stack",
+  "owner": {
+    "name": "Mohd Sameer"
+  },
+  "plugins": [
+    {
+      "name": "claude-bootstrap",
+      "source": "./",
+      "description": "Detect your stack and generate tailored skills, plus 13 review/research agents.",
+      "version": "2.0.0",
+      "category": "productivity",
+      "tags": [
+        "bootstrap",
+        "scaffold",
+        "skills"
+      ]
+    }
+  ]
+}
