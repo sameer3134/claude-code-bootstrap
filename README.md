@@ -24,7 +24,7 @@ Requires Node.js 18+ and [Claude Code](https://claude.com/claude-code).
 The skill is then `/claude-bootstrap:bootstrap`. **Or with npm:**
 
 ```bash
-npx claude-code-bootstrap        # or: npx claude-bootstrap
+npx claude-code-bootstrap
 ```
 
 This copies `.claude/` (the `/bootstrap` skill, templates, agents and a minimal `settings.json`)
@@ -34,7 +34,7 @@ into the current directory. It never overwrites existing files unless you pass `
 
 1. In your project root, run `npx claude-code-bootstrap`.
 2. Open Claude Code in that directory.
-3. Run `/bootstrap` and confirm the detected stack when asked. Or skip Claude: `npx claude-bootstrap hydrate`.
+3. Run `/bootstrap` and confirm the detected stack when asked. Or skip Claude: `npx claude-code-bootstrap hydrate`.
 
 When it finishes you have tailored commands such as `/backend-api-scaffold`,
 `/general-create-plan` and `/chains-bugfix-workflow`, a `CLAUDE.md` with your stack and paths,
@@ -61,7 +61,7 @@ npm test src/components/<ComponentName>/
 
 ## CLI options
 
-`npx claude-bootstrap` (install), `npx claude-bootstrap detect [--json]`, `npx claude-bootstrap hydrate [options]`.
+`npx claude-code-bootstrap` (install), `npx claude-code-bootstrap detect [--json]`, `npx claude-code-bootstrap hydrate [options]`.
 
 | Option | Applies to | Effect |
 |--------|-----------|--------|

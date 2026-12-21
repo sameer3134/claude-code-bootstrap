@@ -7,7 +7,7 @@ disable-model-invocation: true
 
 # /bootstrap
 
-**CLI to use.** If `${CLAUDE_PLUGIN_ROOT}` below was replaced by a real path (this skill is running from the plugin), run the CLI as `node "${CLAUDE_PLUGIN_ROOT}/bin/cli.js"`. Otherwise use `npx claude-bootstrap`. Written as `<cli>` in the steps.
+**CLI to use.** If `${CLAUDE_PLUGIN_ROOT}` below was replaced by a real path (this skill is running from the plugin), run the CLI as `node "${CLAUDE_PLUGIN_ROOT}/bin/cli.js"`. Otherwise use `npx claude-code-bootstrap`. Written as `<cli>` in the steps.
 
 Detection and template filling are done by the `claude-bootstrap` CLI, not by you. Do not fill placeholders by hand: the CLI gives identical output for identical input, and fails if any `{{PLACEHOLDER}}` would be left behind.
 

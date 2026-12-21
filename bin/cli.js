@@ -5,12 +5,12 @@ const path = require('path');
 const args = process.argv.slice(2);
 
 const HELP = `
-claude-bootstrap: detect your stack and generate project-specific Claude Code skills
+claude-code-bootstrap: detect your stack and generate project-specific Claude Code skills
 
 Usage:
-  npx claude-bootstrap [install options]       Copy .claude/ (command, templates, agents) into this repo
-  npx claude-bootstrap detect [--json]         Show the detected stack (writes nothing)
-  npx claude-bootstrap hydrate [options]       Fill templates deterministically and write .claude/skills/
+  npx claude-code-bootstrap [install options]       Copy .claude/ (command, templates, agents) into this repo
+  npx claude-code-bootstrap detect [--json]         Show the detected stack (writes nothing)
+  npx claude-code-bootstrap hydrate [options]       Fill templates deterministically and write .claude/skills/
 
 Install options:
   --force            Overwrite existing files

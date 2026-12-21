@@ -1,7 +1,7 @@
 {
   "name": "claude-code-bootstrap",
   "version": "2.0.0",
-  "description": "Bootstrap Protocol: Self-hydrating AI Infrastructure-as-Code for Claude Code",
+  "description": "Detects your repo's stack and generates project-specific Claude Code skills from templates (deterministic, tested)",
   "main": "./src/setup.js",
   "bin": {
     "claude-bootstrap": "bin/cli.js"
@@ -20,7 +20,8 @@
     "test": "node test/run.js",
     "test:update": "node test/run.js --update",
     "test:dry-run": "node bin/cli.js --dry-run",
-    "validate": "node scripts/validate.js"
+    "validate": "node scripts/validate.js",
+    "prepublishOnly": "npm test"
   },
   "keywords": [
     "claude",
@@ -33,6 +34,14 @@
   ],
   "author": "Mohd Sameer",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sameer3134/claude-testing.git"
+  },
+  "homepage": "https://github.com/sameer3134/claude-testing#readme",
+  "bugs": {
+    "url": "https://github.com/sameer3134/claude-testing/issues"
+  },
   "engines": {
     "node": ">=18"
   }

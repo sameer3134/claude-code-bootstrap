@@ -134,13 +134,13 @@ async function run({ cwd, force = false, dryRun = false, settingsOnly = false, t
 
   if (!dryRun && totals.copied.length > 0) {
     if (templatesOnly) {
-      console.log('\nTemplates restored. Run /bootstrap (or: npx claude-bootstrap hydrate --force) to re-hydrate.\n');
+      console.log('\nTemplates restored. Run /bootstrap (or: npx claude-code-bootstrap hydrate --force) to re-hydrate.\n');
     } else {
       console.log(`
 Next steps:
   1. Open Claude Code in this directory
   2. Run /bootstrap   (detects your stack and generates .claude/skills/)
-     or, without Claude:  npx claude-bootstrap hydrate
+     or, without Claude:  npx claude-code-bootstrap hydrate
 `);
     }
   } else if (dryRun) {
