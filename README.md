@@ -17,7 +17,7 @@ Requires Node.js 18+ and [Claude Code](https://claude.com/claude-code).
 **As a Claude Code plugin** (once the repo is pushed to GitHub):
 
 ```
-/plugin marketplace add sameer3134/claude-testing
+/plugin marketplace add sameer3134/claude-code-bootstrap
 /plugin install claude-bootstrap@claude-bootstrap
 ```
 

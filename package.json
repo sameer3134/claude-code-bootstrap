@@ -36,11 +36,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/sameer3134/claude-testing.git"
+    "url": "git+https://github.com/sameer3134/claude-code-bootstrap.git"
   },
-  "homepage": "https://github.com/sameer3134/claude-testing#readme",
+  "homepage": "https://github.com/sameer3134/claude-code-bootstrap#readme",
   "bugs": {
-    "url": "https://github.com/sameer3134/claude-testing/issues"
+    "url": "https://github.com/sameer3134/claude-code-bootstrap/issues"
   },
   "engines": {
     "node": ">=18"
